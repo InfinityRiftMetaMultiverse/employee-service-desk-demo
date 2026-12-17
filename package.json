@@ -1,0 +1,13 @@
+{
+  "name": "employee-service-desk-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Employee service desk in Microsoft Teams",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
