@@ -1,6 +1,6 @@
 {
   "name": "employee-service-desk-demo",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "Employee service desk in Microsoft Teams",
   "scripts": {
@@ -10,5 +10,5 @@
   "engines": {
     "node": ">=20"
   },
-  "homepage": "https://ethan-paulson-portfolio-infinityriftmetamultiverses-projects.vercel.app/projects/employee-service-desk"
+  "homepage": "https://portfolio.infinityrift.com/projects/employee-service-desk"
 }
