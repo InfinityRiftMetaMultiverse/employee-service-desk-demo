@@ -18,7 +18,7 @@ Run `npm test` using Node.js 20 or newer. The examples assert the expected decis
 
 1. Open the page at a phone width and a desktop width. Confirm the **time off & equipment** panel fits.
 2. Set **Equipment needs a manager above** to **$1000**. Confirm **S-603** shows “Order placed”.
-3. Run again. Verify the same records appear in the same order. Review a flagged record if present and confirm the activity log updates.
+3. Run the sample again. Verify the same records appear in the same order. Review a flagged record if present and confirm the activity log updates.
 4. Reset to **$200**. Compare the default decisions above. Check the page with keyboard controls and reduced motion.
 
 If the graph is missing, confirm the JS and CSS files were copied alongside the HTML. If outcomes differ, check the limit and input order before changing an assertion. No test here certifies a live service or model.
